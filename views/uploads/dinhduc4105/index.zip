@@ -1,0 +1,10 @@
+<br />
+<b>Warning</b>:  Trying to access array offset on value of type null in <b>C:\xampp\htdocs\dropzone_az\models\FileDAO.php</b> on line <b>68</b><br />
+<br />
+<b>Warning</b>:  Trying to access array offset on value of type null in <b>C:\xampp\htdocs\dropzone_az\models\FileDAO.php</b> on line <b>69</b><br />
+<br />
+<b>Warning</b>:  Trying to access array offset on value of type null in <b>C:\xampp\htdocs\dropzone_az\models\FileDAO.php</b> on line <b>70</b><br />
+<br />
+<b>Warning</b>:  Trying to access array offset on value of type null in <b>C:\xampp\htdocs\dropzone_az\models\FileDAO.php</b> on line <b>71</b><br />
+<br />
+<b>Warning</b>:  readfile(views/uploads/dinhduc4105/): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\dropzone_az\controllers\DashBoardController.php</b> on line <b>86</b><br />
